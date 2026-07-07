@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo - Bolsas y Accesorios</title>
+    <style>
+        :root {
+            --bg-dark: #0f0f11;         
+            --bg-card: #1a1a1e;         
+            --accent-gold: #d4af37;     
+            --text-light: #f5f5f7;      
+            --text-muted: #a1a1a6;      
+            --white: #ffffff;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: sans-serif; }
+        body { background-color: var(--bg-dark); color: var(--text-light); padding-bottom: 40px; }
+
+        header {
+            background-color: #1a1a1e;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 1px solid #252529;
+        }
+        .brand-title { font-size: 22px; letter-spacing: 1px; text-transform: uppercase; }
+        .brand-title span { color: var(--accent-gold); }
+
+        .container { max-width: 1100px; margin: 20px auto; padding: 0 15px; }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+            gap: 20px;
+        }
+
+        .product-card {
+            background: var(--bg-card);
+            border-radius: 8px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            border: 1px solid #252529;
+        }
+
+        .product-img-container {
+            background-color: #252529;
+            height: 280px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-muted);
+            font-size: 13px;
+        }
+
+        .product-info { padding: 15px; display: flex; flex-direction: column; flex-grow: 1; }
+        .product-tag { font-size: 11px; color: var(--accent-gold); text-transform: uppercase; margin-bottom: 5px; }
+        .product-title { font-size: 15px; font-weight: 600; margin-bottom: 10px; color: var(--white); min-height: 42px; }
+        .product-price { font-size: 18px; font-weight: bold; color: var(--white); margin-bottom: 15px; margin-top: auto; }
+
+        .btn-whatsapp {
+            background-color: #25d366;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 4px;
+            text-align: center;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="brand-title">Moda & Estilo <span>Catálogo</span></div>
+    </header>
+
+    <div class="container">
+        <div class="products-grid">
+            
+            <!-- Producto 1 -->
+            <div class="product-card">
+                <div class="product-img-container"><img src="panalera.jpg" style="width:100%; height:100%; object-fit:cover;"></div>
+                <div class="product-info">
+                    <div class="product-tag">Steve Madden</div>
+                    <div class="product-title">Pañalera Café STIVE MAIDDEN</div>
+                    <div class="product-price">$1,200 MXN</div>
+                    <a href="https://wa.me/521234567890?text=Hola!%20Me%20interesa%20la%20Pañalera%20Café%20Steve%20Madden" target="_blank" class="btn-whatsapp">
+                        📱 Consultar / Apartar
+                    </a>
+                </div>
+            </div>
+
+            <!-- Producto 2 -->
+            <div class="product-card">
+                <div class="product-img-container"><img src="Mochila.jpg" style="width:100%; height:100%; object-fit:cover;"></div>
+                <div class="product-info">
+                    <div class="product-tag">Steve Madden</div>
+                    <div class="product-title">Mochila Café STIVE MADDEN</div>
+                    <div class="product-price">$1,000 MXN</div>
+                    <a href="https://wa.me/521234567890?text=Hola!%20Me%20interesa%20la%20Mochila%20Café%20Steve%20Madden" target="_blank" class="btn-whatsapp">
+                        📱 Consultar / Apartar
+                    </a>
+                </div>
+            </div>
+
+            <!-- Producto 3 -->
+            <div class="product-card">
+                <div class="product-img-container"><img src="Cinto.jpg" style="width:100%; height:100%; object-fit:cover;"></div>
+                <div class="product-info">
+                    <div class="product-tag">Steve Madden</div>
+                    <div class="product-title">Bolsa + Cinto Negro (Set L/XL)</div>
+                    <div class="product-price">$700 MXN</div>
+                    <a href="https://wa.me/521234567890?text=Hola!%20Me%20interesa%20el%20Set%20de%20Bolsa%20y%20Cinto%20Negro" target="_blank" class="btn-whatsapp">
+                        📱 Consultar / Apartar
+                    </a>
+                </div>
+            </div>
+
+            <!-- Producto 4 -->
+            <div class="product-card">
+                <div class="product-img-container"><img src="Cangurera.JPG" style="width:100%; height:100%; object-fit:cover;"></div>
+                <div class="product-info">
+                    <div class="product-tag">Adidas</div>
+                    <div class="product-title">Cangurera Adidas Negra</div>
+                    <div class="product-price">$500 MXN</div>
+                    <a href="https://wa.me/521234567890?text=Hola!%20Me%20interesa%20la%20Cangurera%20Adidas%20Negra" target="_blank" class="btn-whatsapp">
+                        📱 Consultar / Apartar
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
