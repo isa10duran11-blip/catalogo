@@ -45,12 +45,17 @@
 
         .product-img-container {
             background-color: #252529;
-            height: 280px;
+            height: 320px;
             display: flex;
             align-items: center;
             justify-content: center;
-            color: var(--text-muted);
-            font-size: 13px;
+            overflow: hidden;
+        }
+
+        .product-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
         }
 
         .product-info { padding: 15px; display: flex; flex-direction: column; flex-grow: 1; }
@@ -82,7 +87,9 @@
             
             <!-- Producto 1 -->
             <div class="product-card">
-                <div class="product-img-container"><img src="panalera.jpg" style="width:100%; height:100%; object-fit:cover;"></div>
+                <div class="product-img-container">
+                    <img src="panalera.jpg" class="product-img">
+                </div>
                 <div class="product-info">
                     <div class="product-tag">Steve Madden</div>
                     <div class="product-title">Pañalera Café STIVE MAIDDEN</div>
@@ -95,7 +102,9 @@
 
             <!-- Producto 2 -->
             <div class="product-card">
-                <div class="product-img-container"><img src="Mochila.jpg" style="width:100%; height:100%; object-fit:cover;"></div>
+                <div class="product-img-container">
+                    <img src="Mochila.jpg" class="product-img">
+                </div>
                 <div class="product-info">
                     <div class="product-tag">Steve Madden</div>
                     <div class="product-title">Mochila Café STIVE MADDEN</div>
@@ -108,7 +117,9 @@
 
             <!-- Producto 3 -->
             <div class="product-card">
-                <div class="product-img-container"><img src="Cinto.jpg" style="width:100%; height:100%; object-fit:cover;"></div>
+                <div class="product-img-container">
+                    <img src="Cinto.jpg" class="product-img">
+                </div>
                 <div class="product-info">
                     <div class="product-tag">Steve Madden</div>
                     <div class="product-title">Bolsa + Cinto Negro (Set L/XL)</div>
@@ -121,7 +132,9 @@
 
             <!-- Producto 4 -->
             <div class="product-card">
-                <div class="product-img-container"><img src="Cangurera.JPG" style="width:100%; height:100%; object-fit:cover;"></div>
+                <div class="product-img-container">
+                    <img src="Cangurera.JPG" class="product-img">
+                </div>
                 <div class="product-info">
                     <div class="product-tag">Adidas</div>
                     <div class="product-title">Cangurera Adidas Negra</div>
